@@ -1,5 +1,5 @@
 title=LLM
-tags=ai, llm, harness, python
+tags=ai, tool, llm, coding agent, harness, assistant
 summary=A CLI tool and Python library for interacting with OpenAI, Anthropic’s Claude, Google’s Gemini, Meta’s Llama and dozens of other Large Language Models, both via remote APIs and with models that can be installed and run on your own machine.
 ~~~~~~
 

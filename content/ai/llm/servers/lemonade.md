@@ -1,5 +1,5 @@
 title=Lemonade
-tags=ai, tool, engine, chat ui
+tags=ai, tool, inference engine, chat ui
 summary=Helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs.
 ~~~~~~
 

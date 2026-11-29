@@ -1,5 +1,5 @@
 title=Harnesscode
-tags=ai, llm, agent, coding
+tags=ai, tool, llm, coding agent, harness
 summary=A framework for long-running, unattended AI-driven development.
 ~~~~~~
 

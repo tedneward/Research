@@ -1,5 +1,5 @@
 title=LocalAGI
-tags=ai, tool, agent, platform
+tags=ai, tool, llm, agent, harness
 summary=a powerful, self-hostable AI Agent platform designed for maximum privacy and flexibility as a complete drop-in replacement for OpenAI's Responses APIs with advanced agentic capabilities.
 ~~~~~~
 

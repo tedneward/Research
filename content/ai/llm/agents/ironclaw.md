@@ -1,5 +1,5 @@
 title=IronClaw
-tags=ai, agent
+tags=ai, tool, llm, agent, harness
 summary=OpenClaw inspired implementation in Rust focused on privacy and security.
 ~~~~~~
 

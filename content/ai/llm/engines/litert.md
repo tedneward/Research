@@ -1,7 +1,9 @@
 title=LiteRT
-tags=ai, llm, engine, browser
+tags=ai, llm, inference engine, android, ios, linux, macos, windows
 summary=A high-performance, cross-platform inference runtime for deploying models on edge devices.
 ~~~~~~
+
+*Formerly TensorFlow Lite / LiteRT-LM*
 
 [Website](https://developers.google.com/edge/litert) | [Source](https://github.com/google-ai-edge/LiteRT)
 

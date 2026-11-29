@@ -1,5 +1,5 @@
 title=Goose
-tags=ai, agent, coding, harness
+tags=ai, tool, llm, coding agent, harness
 summary=Your local AI agent, automating engineering tasks seamlessly.
 ~~~~~~
 

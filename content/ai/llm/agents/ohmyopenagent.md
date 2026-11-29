@@ -1,6 +1,6 @@
-title=OmO (Oh My Openagent)
-tags=ai, llm, agent
-summary=OmO is one omo command that turns your tokens into finished work: research across ten thousand sources, a deck people actually get, backends, frontends, code.
+title=Oh My Openagent (OmO)
+tags=ai, tool, llm, coding agent, teams
+summary=Plugs into OpenCode or Codex (or runs standalone) to turn a single coding agent into a coordinated multi-agent dev team.
 ~~~~~~
 
 [Website](https://omo.dev/) | [Source](https://github.com/code-yeongyu/oh-my-openagent)

@@ -1,5 +1,5 @@
 title=NanoClaw
-tags=ai, agent, model
+tags=ai, tool, llm, agent, harness
 summary=The secure personal AI agent that runs securely in containers, built to be understood and customized for your own needs.
 ~~~~~~
 

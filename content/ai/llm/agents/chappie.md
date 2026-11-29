@@ -1,5 +1,5 @@
 title=Chappie
-tags=ai, agent, tool
+tags=ai, tool, llm, agent, harness
 summary=A CLI that turns a repository into an automated build machine.
 ~~~~~~
 

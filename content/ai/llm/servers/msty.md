@@ -1,5 +1,5 @@
 title=Msty
-tags=ai, tool, engine, chat ui
+tags=ai, tool, llm, inference engine, chat ui
 summary=The all-in-one AI studio.
 ~~~~~~
 

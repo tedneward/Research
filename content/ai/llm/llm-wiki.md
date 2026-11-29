@@ -1,5 +1,5 @@
 title=LLM Wiki
-tags=
+tags=ai, llm, reading
 summary=A pattern for building personal knowledge bases using LLMs.
 ~~~~~~
 

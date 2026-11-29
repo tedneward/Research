@@ -1,7 +1,9 @@
 title=Claude
-tags=ai, coding, agent, harness
+tags=ai, tool, llm, coding agent, harness, assistant
 summary=The AI agent.
 ~~~~~~
+
+*Strictly speaking, Claude (Sonnet, Opus, Haiku) is the LLM Engine, but Anthropic also uses the name for its consumer web/desktop chat ui (claude.ai), while Claude Code is its dedicated terminal Agent Harness.*
 
 [Source](https://github.com/anthropics/claude-code) | [Docs](https://code.claude.com/docs/en/quickstart) | [Setup](https://code.claude.com/docs/en/setup) | [Fork/rewrite of leaked Claude Code](https://github.com/ultraworkers/claw-code) | [Official Plugins](https://github.com/anthropics/claude-plugins-official), [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins)
 

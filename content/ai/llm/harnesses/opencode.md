@@ -1,5 +1,5 @@
-title=Opencode
-tags=ai, agent, coding, tool, specification driven development
+title=OpenCode
+tags=ai, tool, llm, coding agent
 summary=An open source agent that helps you write code in your terminal, IDE, or desktop.
 ~~~~~~
 

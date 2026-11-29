@@ -1,5 +1,5 @@
 title=GitHub Copilot
-tags=ai, agent, coding, harness
+tags=ai, tool, llm, coding agent, harness, assistant
 summary=GitHub's coding agent.
 ~~~~~~
 

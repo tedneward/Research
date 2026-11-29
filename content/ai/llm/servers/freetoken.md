@@ -1,5 +1,5 @@
 title=FreeToken
-tags=ai, tool, place, engine, cloud, chat ui
+tags=ai, tool, place, inference engine, cloud, chat ui
 summary=Brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.
 ~~~~~~
 

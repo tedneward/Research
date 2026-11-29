@@ -1,5 +1,5 @@
 title=DeepAgents
-tags=ai, llm, harness, agent, coding
+tags=ai, tool, llm, coding agent, framework, harness
 summary=An open source agent harness built for long-running tasks.
 ~~~~~~
 

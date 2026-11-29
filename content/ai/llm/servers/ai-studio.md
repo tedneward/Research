@@ -1,5 +1,5 @@
 title=Google AI Studio
-tags=ai, tool, place, engine, cloud, chat ui
+tags=ai, tool, place, inference engine, cloud, chat ui
 summary=Google's Gemini-powered answer engine website.
 ~~~~~~
 

@@ -1,5 +1,5 @@
 title=Crush (formerly Opencode)
-tags=ai, llm, coding, harness
+tags=ai, tool, llm, coding agent, harness
 summary=Glamourous agentic coding for all.
 ~~~~~~
 

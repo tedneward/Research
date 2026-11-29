@@ -3,6 +3,12 @@ tags=ai
 summary=Collection of links, notes, and models.
 ~~~~~~
 
+## Terminology
+
+* "engine": generates test
+* "harness": wraps an engine in a control loop with tools and memory
+* "agent": the complete running system created when you combine them (Engine + Harness + Goal)
+
 ## Places
 
 * [AI Agent Local LLM Inference Device Deployment Guide](https://llmdev.guide/)
