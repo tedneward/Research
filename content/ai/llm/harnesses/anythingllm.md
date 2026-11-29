@@ -9,6 +9,8 @@ A full-stack application that enables you to turn any document, resource, or pie
 
 ![Chatting](https://github.com/Mintplex-Labs/anything-llm/assets/16845892/cfc5f47c-bd91-4067-986c-f3f49621a859)
 
+macOS: `brew install --cask anythingllm`
+
 ### Product Overview
 
 AnythingLLM is a full-stack application where you can use commercial off-the-shelf LLMs or popular open source LLMs and vectorDB solutions to build a private ChatGPT with no compromises that you can run locally as well as host remotely and be able to chat intelligently with any documents you provide it.
