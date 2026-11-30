@@ -3,6 +3,12 @@ tags=ai, llm, reading
 summary=Notes and links on the concept of being "AI-Native" and "AI-Native Development".
 ~~~~~~
 
+## Reading
+
+### Articles, Blogs, Essays
+
+* [How AI-native systems are built](https://thenewstack.io/building-ai-native-systems/)
+
 ## Course
 
 [CS146S: The Modern Software Developer](https://themodernsoftware.dev/) (Stanford University): This course examines the emerging practices and technologies behind AI-native software development, including MCP, agent skills, spec-driven development, loop engineering, and the software factory. Students will learn how to provide agents with the right context and capabilities, translate product requirements into executable specifications, and design iterative workflows in which humans and agents plan, build, evaluate, and improve software together. Through hands-on assignments, projects, and talks from practitioners building the next generation of developer tools, students will explore both the capabilities and limitations of current coding agents. By the end of the course, students will be able to design effective agent-driven workflows, compose tools and skills into reliable development systems, and apply software-factory principles to building and evolving software at greater speed and scale.
