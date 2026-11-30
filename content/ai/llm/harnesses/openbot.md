@@ -3,7 +3,7 @@ tags=ai, llm, agent, assistant
 summary=Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after.
 ~~~~~~
 
-[Website](https://www.copilotkit.ai/openbot) | [Source](https://github.com/CopilotKit/openbot)
+[Website](https://open.bot) | [Source](https://github.com/CopilotKit/OpenBot)
 
 The AI assistant your company can actually own. Same shape as ChatGPT, Claude or Grok, with one difference that matters: it runs on your infrastructure and you can change anything about it. Any agent stack, through AG-UI. Each coworker gets a real browser with its own logins, its own files, and only the tools you grant. Every action decided before it happens and recorded after.
 
