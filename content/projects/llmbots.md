@@ -12,7 +12,13 @@ Discover how to make use of LLM-powered tools to automate/supplement some or all
 
 One open question is that of scheduling and/or process execution; in the cloud, the servers are running 24/7. Do I want something similarly on "all the time"? Can I get away with something run in the mornings or when the laptop comes out of sleep?
 
+# Questions
+
+- Should I try to build something in Python/etc to orchestrate certain kinds of responses? Or can I get away with an existing harness?
+
+# Discoveries
+
 ## Skills
 Some of this is handled via skills? 
 
-* skills.sh has some skills around `gws`, the command-line Google binary.
+* skills.sh has some skills around `gws`, the command-line Google binary. Guessing we could probably 
