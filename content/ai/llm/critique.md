@@ -75,14 +75,15 @@ summary=A collection of links and notes talking about or criticizing/critiquing 
 
 ### Productivity
 
-- [AI Doesn't Reduce Work—It Intensifies It](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it)
+- [Artificial Intelligence in the Firm: Bottlenecks in Software Production](https://fion.ac/jellyfish.pdf): "We examine the impacts of generative AI on productivity, output, and employment in software engineering. Firm production requires combining complementary inputs, across which AI has differential productivity effects. Inputs that are difficult to automate can become “bottlenecks,” constraining output and shaping labor demand. We study these dynamics using a novel proprietary dataset from an engineering analytics platform, covering 445M work events — GitHub coding activity, Jira issues, and Google Calendar events — for 720,542 workers at 655 firms. We estimate the effects of two generations of AI coding tools — assistants and agents — by exploiting variation in timing of firm adoption. *AI substantially increases code output but has small effects on final software output and no detectable effect on employment. Code review becomes the bottleneck. Code waits longer to reach a reviewer, spends longer in active review, and receives more requested changes.* We build and calibrate a model of firm production and AI adoption, then use it to simulate AI’s long-run impacts under continued firm adjustment and technological progress, predicting growth in output and declines in total employment, with smaller effects if the review bottleneck persists." (Latest reviewed release: November 19, 2026)
+- [AI Doesn't Reduce Work--It Intensifies It](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it)
 - [AI-Generated "Workslop" Is Destroying Productivity](https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity)
 - [When Using AI Leads to "Brain Fry"](https://hbr.org/2026/03/when-using-ai-leads-to-brain-fry)
 - [The Hidden Costs of Coding With Generative AI](https://sloanreview.mit.edu/article/the-hidden-costs-of-coding-with-generative-ai/)
 - [The Hidden Costs of AI Coding Assistants: Insights from a Senior Developer](https://blog.devgenius.io/the-hidden-costs-of-ai-coding-assistants-insights-from-a-senior-developer-76274fe6b345)
-- ["My new hobby: watching AI slowly drive Microsoft employees insane"](https://www.reddit.com/r/ExperiencedDevs/comments/1krttqo/my_new_hobby_watching_ai_slowly_drive_microsoft/)
+- [My new hobby: watching AI slowly drive Microsoft employees insane](https://www.reddit.com/r/ExperiencedDevs/comments/1krttqo/my_new_hobby_watching_ai_slowly_drive_microsoft/)
 - [The Problem With Letting AI Do the Grunt Work](https://www.theatlantic.com/ideas/2025/12/ai-entry-level-creative-jobs/685297/)
-- ["AI coding tools make developers slower but they think they're faster, study finds"](https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/)
+- [AI coding tools make developers slower but they think they're faster, study finds](https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/)
 
 ### Reinforcing Societal Bias
 
