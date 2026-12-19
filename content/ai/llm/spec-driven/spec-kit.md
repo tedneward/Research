@@ -20,6 +20,43 @@ Crucially, your role isn’t just to steer. It’s to verify. At each phase, you
 
 ---
 
+# Workflow
+*(as of 16 Dec 2026)*
+
+#### Once
+`uv tool install specify-cli --from git+https://github.com/github/spec-kit.git` to install the `specify` tool
+
+`specify --version` to verify installation; `1.5.2.dev0` as of now
+
+#### Once-per-project
+
+New:
+
+* OpenCode: `specify init . --integration opencode --integration-options="--configure-ignore-file"`
+
+Existing:
+
+* OpenCode: `specify integration install opencode --integration-options="--configure-ignore-file"`
+
+Once installed:
+
+* In the coding agent: `/speckit.constitution` Establish your non-negotiable architectural rules, tech stack, and coding standards in .specify/memory/constitution.md.` Without any further prompt, it will respond with some questions. (I suspect it will scan a README.md or other docs for hints on what to put in here.)
+
+#### Per feature/proposal
+
+1. `/speckit.specify <prompt>`: Describe what you want to build and why (user stories and requirements, without implementation details).
+2. `/speckit.clarify`. (Optional) Have the agent identify and resolve ambiguities in your specification.
+3. `/speckit.plan <prompt>`. Define how to build it (architecture, dependencies, and testing strategy).
+4. `/speckit.tasks`. Break the technical plan down into an actionable checklist in tasks.md.
+5. `/speckit.implement`. Instruct OpenCode to execute the generated tasks and write the code.
+
+## 
+Common Gotchas & Tips
+
+* **Hidden file visibility.** If you initialized without `--configure-ignore-file` and OpenCode says it cannot find `.specify` templates, add `!.specify/` and `!.specify/**` to a `.ignore` file in your project root.
+
+---
+
 # README
 
 ## 🤔 What is Spec-Driven Development?
