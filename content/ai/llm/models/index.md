@@ -200,7 +200,7 @@ The “best” model is the one that fits your product requirements, works withi
 - [7 Small Specialist Models that Beat Giant LLMs at One Job](https://www.kdnuggets.com/7-small-specialist-models-that-beat-giant-llms-at-one-job):
 
     Job | Model | Size | License | What it beats
-    --- + ----- + ---- + ------- + -------------
+    --- | ----- | ---- | ------- | -------------
     Transcription | **[Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)** | 0.6B | CC-BY-4.0 | Whisper large-v3, on accuracy and speed 
     Optical character recognition (OCR) | **[PaddleOCR-VL-1.6](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6)** | 0.9B | Apache 2.0 | Gemini 3 Pro and GPT-5.2 on OmniDocBench v1.6 
     Entity extraction | **[GLiNER](https://github.com/urchade/GLiNER)** | 50M to ~300M | Check per checkpoint | ChatGPT on zero-shot named entity recognition (NER)
