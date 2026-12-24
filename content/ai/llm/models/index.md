@@ -197,6 +197,18 @@ The “best” model is the one that fits your product requirements, works withi
 - [The Best Open-Source SLMs in 2026](https://www.bentoml.com/blog/the-best-open-source-small-language-models)
 - [The Best Open-Source Vision Language Models in 2026](https://www.bentoml.com/blog/multimodal-ai-a-guide-to-open-source-vision-language-models)
 - [The Best Open-Source Image Generation Models in 2026](https://bentoml.com/blog/a-guide-to-open-source-image-generation-models)
+- [7 Small Specialist Models that Beat Giant LLMs at One Job](https://www.kdnuggets.com/7-small-specialist-models-that-beat-giant-llms-at-one-job):
+
+    # | Job | Model | Size | License | What it beats
+    - + --- + ----- + ---- + ------- + -------------
+    1 | Transcription | **[Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)** | 0.6B | CC-BY-4.0 | Whisper large-v3, on accuracy and speed 
+    2 | Optical character recognition (OCR) | **[PaddleOCR-VL-1.6](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6)** | 0.9B | Apache 2.0 | Gemini 3 Pro and GPT-5.2 on OmniDocBench v1.6 
+    3 | Entity extraction | **[GLiNER](https://github.com/urchade/GLiNER)** | 50M to ~300M | Check per checkpoint | ChatGPT on zero-shot named entity recognition (NER)
+    4 | Embeddings | **[EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m)** | 308M | Gemma terms | Open embedding models under 500M 
+    5 | Routing | **[Arch-Router](https://huggingface.co/katanemo/Arch-Router-1.5B)** | 1.5B | Katanemo license | GPT-4o and Claude-Sonnet-3.7 on routing 
+    6 | Decisions | **[Nemotron-Orchestrator-8B](https://huggingface.co/nvidia/Nemotron-Orchestrator-8B)** | 8B | NVIDIA License (research only) | GPT-5 on Humanity's Last Exam 
+    7 | Speech output | **[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)** | 82M | Apache 2.0 | Larger open text-to-speech (TTS) models in blind listening tests
+
 - [Top 7 Open Source OCR Models](https://www.kdnuggets.com/top-7-open-source-ocr-models)
 - [Can You Run LLMs Locally Without a GPU? I Tested 8 Models on Linux](https://itsfoss.com/testing-local-llms-without-gpu/): I used Ollama in this setup.
 

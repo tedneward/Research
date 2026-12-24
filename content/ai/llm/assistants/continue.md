@@ -5,6 +5,8 @@ summary=Open-source CLI and IDE agent for coding models.
 
 [Website](https://www.continue.dev/) | [Source](https://github.com/continuedev/continue)
 
+***Acquired by Codex in mid-2026; Repo is now read-only.***
+
 ## Getting Started
 
 ### VS Code
