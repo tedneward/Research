@@ -2,18 +2,10 @@ title=C++ atomics, lock-free libraries and tools, and the memory model
 tags=native, reading
 summary=A collection of readings and research on C++ memory model and related concurrency/synchronization concepts.
 ~~~~~~
-# Contents
 
-* [Readings](#readings)
-* [References](#references)
-* [Software](#software): [Data Structures](#software---data-structures)
-* [Talks](#talks)
+## Reading
 
----
-
-# Readings
-
-## Blogs
+### Blogs
 
 - Anthony Williams
 	- https://www.justsoftwaresolutions.co.uk/threading/implementing_dekkers_algorithm_with_fences.html
@@ -89,7 +81,7 @@ summary=A collection of readings and research on C++ memory model and related co
 - Trip Report: Ad-Hoc Meeting on Threads in C++
 	- http://www.artima.com/cppsource/threads_meeting.html
 
-## Dissertations
+### Dissertations
 
 - Compiler optimisations and relaxed memory consistency models 
 	- 2017 PhD dissertation; Robin Morisset
@@ -116,7 +108,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- https://doi.org/10.17863/CAM.39379 
 	- https://www.repository.cam.ac.uk/handle/1810/292229
 
-## Papers - Data Structures
+### Papers - Data Structures
 
 - Practical lock freedom
 	- 2004 Cambridge University Technical Report UCAM-CL-TR-579; Keir Fraser
@@ -135,7 +127,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- (lock-free lock-free stack, queues, unordered set/map, skip-list)
 	- https://github.com/khizmax/libcds#references
 
-## Papers - Implementation
+### Papers - Implementation
 
 - Common Compiler Optimisations are Invalid in the C11 Memory Model and what we can do about it
 	- POPL 2015
@@ -148,7 +140,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- Robin Morisset, Francesco Zappa Nardelli
 	- https://conf.researchr.org/event/CC-2017/cc-2017-papers-partially-redundant-fence-elimination-for-x86-arm-and-power-processors
 
-## Papers - Memory Model
+### Papers - Memory Model
 
 - A Promising Semantics for Relaxed-Memory Concurrency
 	- POPL 2017
@@ -237,9 +229,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- Hans-J. Boehm, Sarita V. Adve
 	- https://queue.acm.org/detail.cfm?id=2088916
 
----
-
-# References
+### References
 
 - 1024cores
 	- http://www.1024cores.net/
@@ -282,7 +272,7 @@ summary=A collection of readings and research on C++ memory model and related co
 - Why the "volatile" type class should not be used
 	- https://www.kernel.org/doc/Documentation/volatile-considered-harmful.txt
 
-## Books
+### Books
 
 - A Primer on Memory Consistency and Cache Coherence, Second Edition
 	- Synthesis Lectures on Computer Architecture 15:1 (2020)
@@ -307,7 +297,7 @@ summary=A collection of readings and research on C++ memory model and related co
 
 ---
 
-# Software
+## Software
 
 - act: automagic compiler tormentor
 	- act is a toolbox for finding concurrency memory model discrepancies between C code and its compiled assembly.
@@ -342,7 +332,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- https://github.com/gramoli/synchrobench
 	- A benchmark to compare synchronization techniques for multicore programming
 
-## Software - Data Structures
+### Software - Data Structures
 
 - ASCYLIB
 	- https://github.com/LPD-EPFL/ASCYLIB
@@ -382,9 +372,9 @@ summary=A collection of readings and research on C++ memory model and related co
 
 ---
 
-# Talks
+## Talks
 
-## Slides
+### Slides
 
 - COMP 522: Multicore Computing - Presentations
 	- https://www.cs.rice.edu/~johnmc/comp522/lecture-notes/
@@ -404,9 +394,9 @@ summary=A collection of readings and research on C++ memory model and related co
 -  Sarita Adve's Research Group - Talks
 	- http://rsim.cs.illinois.edu/pubs.html#talks
 
-## Videos
+### Videos
 
-### 2019
+#### 2019
 
 - Atomics, Locks, and Tasks
 	- CppCon 2019; Rainer Grimm
@@ -438,7 +428,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- http://www.cs.tau.ac.il/~orilahav/papers/lahav_c11.pdf
 	- https://hydraconf.com/2019/talks/143pbdxfvijthb8rg3qk6e/
 
-### 2018
+#### 2018
 
 - A “Post-ISA” Era in Computer Systems: Challenges and Opportunities
 	- PLDI 2018; Margaret Martonosi
@@ -447,7 +437,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- CppCon 2018; Bryce Adelstein Lelbach
 	- https://www.youtube.com/watch?v=FJIn1YhPJJc
 
-### 2017
+#### 2017
 
 - C++ atomics, from basic to advanced. What do they really do?
 	- CppCon 2017; Fedor Pikus
@@ -465,7 +455,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- https://www.youtube.com/watch?v=OfTy3ymDwWE
 	- http://cppcast.com/2017/08/samy-bahra/
 
-### 2016
+#### 2016
 
 - The speed of concurrency (is lock-free faster?)
 	- CppCon 2016; Fedor Pikus
@@ -473,7 +463,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- Video: https://channel9.msdn.com/Events/CPP/CppCon-2016/CppCon-2016-Fedor-Pikus-The-speed-of-concurrency-is-lock-free-faster
 	- Video: https://www.youtube.com/watch?v=9hJkWwHDDxs
 
-### 2015
+#### 2015
 
 - Atomic Counters or A Lesson on Performance and Hardware Concurrency
 	- ACCU 2015
@@ -519,7 +509,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- NDC 2015: Chris Shore
 	- https://vimeo.com/131637104
 
-### 2014
+#### 2014
 
 - Lockless programming
 	- Atmosphere 2014; Tomasz Baranski
@@ -561,7 +551,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- https://github.com/meekrosoft/cppmemmodel
 	- Slides: https://meekrosoft.github.io/cppmemmodel/
 
-### 2013
+#### 2013
 
 - Shattering Illusions in Lock-Free Worlds: Compiler/Hardware Behaviors OSes/VMs
 	- Black Hat USA 2013; Marc Blanchou
@@ -578,7 +568,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- Video: https://www.youtube.com/watch?v=Dfagg__PuKw
 	- Paper: http://sigops.org/sosp/sosp13/papers/p33-david.pdf
 
-### 2012
+#### 2012
 
 - atomic Weapons: The C++ Memory Model and Modern Hardware
 	- C++ and Beyond 2012; Herb Sutter
@@ -598,7 +588,7 @@ summary=A collection of readings and research on C++ memory model and related co
 		- https://www.youtube.com/watch?v=UWx4EA2uBzs
 		- https://www.youtube.com/watch?v=TnCWTPuWzIk
 
-### 2011
+#### 2011
 
 - Lockfree Programming Part 2: Data Structures
 	- BoostCon 2011; Tony Van Eerd
@@ -606,7 +596,7 @@ summary=A collection of readings and research on C++ memory model and related co
 	- (Part 2: continuing from where BoostCon 2010 left off)
 	- Slides: https://github.com/boostcon/2011_presentations/raw/master/wed/lockfree_2011_slides.pdf
 
-### 2010
+#### 2010
 
 - The Basics of Lock-free Programming
 	- BoostCon 2010; Tony Van Eerd
