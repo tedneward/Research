@@ -1,5 +1,5 @@
 title=OpenXava
-tags=platform, low-code, jvm
+tags=platform, presentation, low-code, jvm
 summary=Low-Code Platform for Rapid Development of Enterprise Web Applications.
 ~~~~~~
 

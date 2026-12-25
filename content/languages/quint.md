@@ -1,9 +1,9 @@
 title=Quint
-tags=language, logic, specification, distribution
+tags=language, logic, spec-oriented, specification, distribution
 summary=A modern specification language that is a particularly good fit for distributed systems.
 ~~~~~~
 
-[Website](https://quint-lang.org/) | [Source](https://github.com/informalsystems/quint)
+[Website](https://quint.sh/) | [Source](https://github.com/quint-co/quint)
 
 Example: A bank (with a bug):
 ```

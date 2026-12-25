@@ -1,7 +1,9 @@
 title=Cline
-tags=tags=ai, tool, llm, coding agent, harness, assistant
+tags=ai, tool, llm, coding agent, harness, assistant
 summary=Autonomous coding agent right in your IDE, capable of creating/editing files, executing commands, using the browser, and more with your permission every step of the way.
 ~~~~~~
+
+*(Joined Replit - 16 Dec 2026; OSS is still available, but no Cline-cloud-hosted models available)*
 
 [Website](https://cline.bot/) | [Source](https://github.com/cline/cline)
 

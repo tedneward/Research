@@ -21,3 +21,5 @@ summary=Training and fine-tuning language models.
 
 * [How to Train an LLM on Your Own Data: Beginner’s Guide](https://www.heavybit.com/library/article/train-LLM-on-own-data)
 
+* [Watched Someone Build an LLM in 60 Minutes. It’s Maths All the Way Down.](https://www.dev-craft.be/2026/11/watched-someone-build-an-llm-in-60-minutes-its-maths-all-the-way-down/) [Source](https://github.com/bartdesmet/TinyLLM): "On Thursday evening I sat in Room Eighty at the MAS in Antwerp and watched Bart De Smet build a GPT-style language model from scratch. He used plain C# and the standard .NET libraries, with no PyTorch and no NuGet magic. Within an hour, he had a model trained on Shakespeare’s sonnets that he could talk to. The code is on GitHub as TinyLLM, and it’s worth cloning. Bart wrote it to be clear rather than fast. Every multiply, add, and exponent creates its own heap node, so one forward pass through the default configuration allocates about 280,000 of them. That makes it painfully slow, but it also means you can set a breakpoint anywhere and see exactly where a number came from."
+

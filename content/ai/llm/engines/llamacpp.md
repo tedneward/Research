@@ -5,6 +5,8 @@ summary=Widely used inference engine for running local models.
 
 [Source](https://github.com/ggml-org/llama.cpp) | [Deepwiki](https://deepwiki.com/ggml-org/llama.cpp)
 
+"This is the engine everything else is borrowing."
+
 ## Related Implementations
 
 - [llama-cpp-python](https://llama-cpp-python.readthedocs.io/en/latest/) - llama-cpp bindings for Python [Source](https://github.com/abetlen/llama-cpp-python)

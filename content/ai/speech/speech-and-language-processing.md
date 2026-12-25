@@ -1,5 +1,5 @@
 title=Speech and Language Processing (3rd ed)
-tags=reading, books, nlp
+tags=reading, ai, speech, books, nlp
 summary=A online textbook (draft) of NLP topics.
 ~~~~~~
 
