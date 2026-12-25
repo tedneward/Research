@@ -1,5 +1,5 @@
 title=LMStudio
-tags=ai, tool, inference engine, chat ui, llm server
+tags=ai, tool, inference engine, harness, portal
 summary=Locally-installed host for LLMs.
 ~~~~~~
 

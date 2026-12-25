@@ -1,5 +1,5 @@
 title=PageAssist
-tags=ai, tool, engine, chat ui
+tags=ai, tool, inference engine, portal
 summary=A Web UI for Local AI Models.
 ~~~~~~
 

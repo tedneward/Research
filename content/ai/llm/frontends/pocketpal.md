@@ -1,5 +1,5 @@
 title=PocketPal
-tags=ai, llm, chat frontend, android
+tags=ai, llm, android, inference engine, portal
 summary=Locally-hosted AI chat interface for Android.
 ~~~~~~
 

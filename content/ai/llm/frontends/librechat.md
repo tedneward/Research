@@ -1,5 +1,5 @@
 title=LibreChat
-tags=ai, tool, engine, chat ui, lightweight harness
+tags=ai, tool, harness, agent, portal
 summary=Brings together all your AI conversations in one unified, customizable interface.
 ~~~~~~
 
@@ -17,8 +17,6 @@ cd LibreChat && docker-compose up -d
 
 
 # ✨ Features
-
-[](https://github.com/LibreChat-AI/LibreChat#-features)
 
 -   🖥️ **UI & Experience** inspired by ChatGPT with enhanced design and features
 -   🤖 **AI Model Selection**:

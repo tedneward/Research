@@ -1,5 +1,5 @@
 title=ChatBox
-tags=ai, tool, engine, chat ui
+tags=ai, tool, portal
 summary=User-friendly desktop client app for AI models/LLMs
 ~~~~~~
 

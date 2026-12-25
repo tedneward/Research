@@ -1,5 +1,5 @@
 title=Oobabooga
-tags=ai, tool, llm, inference engine, chat ui
+tags=ai, tool, llm, inference engine, harness, portal
 summary=The original local LLM interface; text, vision, tool-calling, training, and more,  100% offline.
 ~~~~~~
 

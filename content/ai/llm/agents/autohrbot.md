@@ -1,5 +1,5 @@
 title=Autonomous HR Chatbot
-tags=ai, agent
+tags=ai, llm, agent
 summary=Agent that answers HR-related queries using tools.
 ~~~~~~
 

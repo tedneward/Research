@@ -1,5 +1,5 @@
 title=Oh My Openagent (OmO)
-tags=ai, tool, llm, coding agent, teams
+tags=ai, tool, llm, harness, agent, organization
 summary=Plugs into OpenCode or Codex (or runs standalone) to turn a single coding agent into a coordinated multi-agent dev team.
 ~~~~~~
 

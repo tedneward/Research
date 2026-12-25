@@ -1,5 +1,5 @@
 title=Ollama
-tags=ai, llm, inference engine
+tags=ai, llm, inference engine, harness
 summary=Locally-installed host for LLMs.
 ~~~~~~
 

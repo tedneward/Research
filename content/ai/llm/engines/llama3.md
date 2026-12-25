@@ -1,5 +1,5 @@
 title=Llama-3
-tags=ai, library, jvm
+tags=ai, library, llm, engine, jvm
 summary=Practical Llama 3 inference in Java.
 ~~~~~~
 

@@ -10,6 +10,7 @@ Choose LangGraph when you want low-level control for building stateful, long-run
 
 ## Tutorials
 
+- [LangGraph101: Let's build a deep research agent](https://towardsdatascience.com/langgraph-101-lets-build-a-deep-research-agent/)
 - https://towardsdatascience.com/langgraph-101-lets-build-a-deep-research-agent/ : Learn LangGraph fundamentals from Google’s open-source full-stack implementation
 - Learning LangGraphJS:
 

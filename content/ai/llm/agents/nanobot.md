@@ -1,5 +1,5 @@
 title=NanoBot
-tags=ai, agent
+tags=ai, llm, harness, agent, portal
 summary=An ultra-lightweight personal AI assistant inspired by OpenClaw.
 ~~~~~~
 

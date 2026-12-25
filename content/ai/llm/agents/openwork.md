@@ -1,5 +1,5 @@
 title=OpenWork
-tags=ai, tool, llm, agent, harness
+tags=ai, tool, llm, harness, agent, portal
 summary=An open-source alternative to Claude Cowork built for teams, powered by OpenCode
 ~~~~~~
 

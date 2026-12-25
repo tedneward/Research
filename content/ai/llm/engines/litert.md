@@ -30,4 +30,4 @@ summary=A high-performance, cross-platform inference runtime for deploying model
 ### Articles
 
 * [LiteRT.js, Google's high performance Web AI Inference](https://developers.googleblog.com/litertjs-googles-high-performance-web-ai-inference/)
-
+* [LiteRT: The Universal Framework for On-Device AI](https://developers.googleblog.com/litert-the-universal-framework-for-on-device-ai/)
