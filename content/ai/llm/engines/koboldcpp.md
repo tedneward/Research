@@ -1,5 +1,5 @@
 title=KoboldCPP
-tags=ai, tool, llm, inference engine, chat ui
+tags=ai, tool, llm, inference engine, portal
 summary=Run GGUF AI models locally with a KoboldAI UI. One File. Zero Install.
 ~~~~~~
 

@@ -1,5 +1,5 @@
 title=Codex
-tags=ai, agent
+tags=ai, llm, harness, agent, portal
 summary=OpenAI coding agent (ChatGPT).
 ~~~~~~
 

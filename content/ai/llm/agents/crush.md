@@ -1,5 +1,5 @@
 title=Crush
-tags=ai, agent, coding
+tags=ai, llm, harness, agent, portal
 summary=Glamourous agentic coding for all 
 ~~~~~~
 

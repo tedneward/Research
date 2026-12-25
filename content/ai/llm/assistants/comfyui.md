@@ -1,5 +1,5 @@
 title=ComfyUI
-tags=ai, tool, llm, coding agent, assistant, workflow, generative, image, video, audio
+tags=ai, tool, llm, inference engine, harness, portal, generative, image, video, audio
 summary=A node-based Gradio GUI designed for generative AI models to generate AI images, video, and audio locally on your own hardware.
 ~~~~~~
 

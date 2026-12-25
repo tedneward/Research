@@ -1,5 +1,5 @@
 title=ActivePieces
-tags=ai, llm, workflow, framework
+tags=ai, llm, harness, agent, framework, portal, automation
 summary=All-in-one AI automation designed to be extensible through a type-safe pieces framework written in TypeScript.
 ~~~~~~
 

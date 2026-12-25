@@ -1,5 +1,5 @@
 title=Kimi Code
-tags=ai, tool, llm, coding agent
+tags=ai, tool, llm, harness, agent, portal
 summary=The Starting Point for Next-Gen Agents
 ~~~~~~
 

@@ -1,5 +1,5 @@
 title=OpenVino
-tags=ai, llm, engine
+tags=ai, llm, engine, framework
 summary=An open source AI toolkit that makes it easier to write once, deploy anywhere.
 ~~~~~~
 

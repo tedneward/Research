@@ -1,5 +1,5 @@
 title=Continue.dev
-tags=ai, tool, llm, coding agent, assistant
+tags=ai, tool, llm, harness, agent, portal
 summary=Open-source CLI and IDE agent for coding models.
 ~~~~~~
 

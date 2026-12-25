@@ -33,21 +33,6 @@ tags=ai, machine learning, fuzzy logic, logic, expert system, nlp
 * [How Google Workspace CLI Made My Claude Code Setup 10x More Powerful](https://aimaker.substack.com/p/google-workspace-cli-claude-code-daily-operating-system)
 * [I automated my entire read-it-later workflow with a local LLM so every article I save gets summarized overnight](https://www.xda-developers.com/automate-read-it-later-workflow-with-local-llm-to-summarize-articles/)
 
-### Suggestions
-
-10 Agent Projects: a list of 10 AI agent projects you can try this weekend. They go from basic single agents to more advanced multi-agent systems.
-
--   **[Building an Agentic RAG Pipeline](https://amanxai.com/2025/12/30/building-an-agentic-rag-pipeline/)**
--   **[Build a Multi-Agent System With LangGraph](https://amanxai.com/2025/12/09/build-a-multi-agent-system-with-langgraph/)**
--   **[Build a Real-Time AI Assistant Using RAG + LangChain](https://amanxai.com/2025/11/18/build-a-real-time-ai-assistant-using-rag-langchain/)**
--   **[Build an AI Agent to Automate Your Research](https://amanxai.com/2025/11/11/build-an-ai-agent-to-automate-your-research/)**
--   **[Building a Multi-Agent System using Gemini API](https://amanxai.com/2025/09/16/building-a-multi-agent-system-using-gemini-api/)**
--   **[Build an AI Agent to Master a Game](https://amanxai.com/2025/09/09/build-an-ai-agent-to-master-a-game-using-python/)**
--   **[Building AI Agents with CrewAI](https://amanxai.com/2025/07/01/building-ai-agents-with-crewai-using-python/)**
--   **[Building an AI Agent using OpenAI API](https://amanxai.com/2025/04/29/building-an-ai-agent-using-openai-api/)**
--   **[AI Trading Agent using Reinforcement Learning](https://amanxai.com/2025/02/18/building-an-ai-agent-using-agentic-ai/)**
--   **[Building an AI Research Agent for Image Analysis](https://developer.ibm.com/tutorials/awb-build-ai-research-agent-image-analysis-granite/)**
-
 ## People-centric
 
 * Dr Michael Stal
@@ -73,7 +58,6 @@ tags=ai, machine learning, fuzzy logic, logic, expert system, nlp
     5. Dive into the beauty of engineering a GenAI Application with *AI Engineering* by Chip Huyen . It will level you up to think from the whole system perspective.
     6. *Build Generative AI Services with FastAPI* with Ali Parandeh, CEng . A very practical book to knot all you have learnt and will help you in building a GenAI system.
 
-* [LangGraph101: Let's build a deep research agent](https://towardsdatascience.com/langgraph-101-lets-build-a-deep-research-agent/)
 * [Quantifying AI-Human Strategy](https://osf.io/preprints/psyarxiv/vbkmt_v1): "We introduce a novel Bayesian Item Response Theory framework to quantify human–AI  synergy, separating individual and  collaborative ability while controlling for task difficulty in interactive settings. Unlike standard static benchmarks, our approach models human–AI performance as a joint process, capturing both user-specific factors and moment-to-moment fluctuations. We validate the frame-work by applying it to human–AI benchmark data (n=667) and find significant synergy. We demonstrate that collaboration  ability is distinct from individual problem-solving ability. Users better able to infer and adapt to others’ perspectives achieve superior collaborative performance with AI--but not when working alone. Moreover, moment-to-moment fluctuations in perspective taking influence AI response quality, highlighting the role of dynamic user factors in collaboration. By introducing a principled framework to analyze data from human-AI collaboration, interactive benchmarks can better complement current single-task bench-marks and crowd-assessment methods. This work informs the design and training of language models that transcend static prompt benchmarks to achieve adaptive,socially aware collaboration with diverse and dynamic human partners."
 * [The New Operational Stack: From IaC to Platforms to AI Agents](https://thenewstack.io/the-new-operational-stack-from-iac-to-platforms-to-ai-agents/)
 * [The Three Best Pieces of Writing About AI in 2026 That You Must Read Right Now](https://www.thealgorithmicbridge.com/p/the-three-best-pieces-of-writing): The first is Matt Shumer’s “[Something Big Is Happening](https://x.com/i/status/2021256989876109403),” which amassed north of 80 million views on X, bringing together the entire timeline in a miracle not seen since St. Paul walked the paths of the old world proselytizing for Christ’s word (the godlike reach of Shumer’s essay can be explained by the fact that the title allows every single person to project the biggest thing in their lives right now as the thing happening to everyone else: we all have main character syndrome, especially myself). To Shumer, the big thing happening is AI, plain and simple, without caveats or nuances: AI is big and AI is happening (it's probably irrelevant that he's an AI founder himself with a tendency to hype up claims that don't hold up under scrutiny).
@@ -85,10 +69,6 @@ tags=ai, machine learning, fuzzy logic, logic, expert system, nlp
 
 
 ## Definitions
-
-### Assistants
-
-* [DeepTutor: AI-Powered Personalized Learning Assistant](https://github.com/HKUDS/DeepTutor): Your AI Learning Companion - Transform any document into an interactive learning experience
 
 ### [Expert Systems](/tags/expert%20system.html) / [Rules Engines](/tags/rules.html)
 
@@ -120,21 +100,78 @@ An advanced artificial intelligence (AI) system, built on deep learning and tran
 
 * ["On the Biology of a Large Language Model"](https://transformer-circuits.pub/2025/attribution-graphs/biology.html): "We investigate the internal mechanisms used by Claude 3.5 Haiku — Anthropic's lightweight production model — in a variety of contexts, using our circuit tracing methodology."
 
-#### [Agents](/ai/llm/agents)
+#### [Models](llm/models)
+The trained neural network collection of nodes and vectors that constitute the core of an LLM-based stack.
+
+#### [Inference Engines](llm/engines)
+The software that actually runs the model: loads model weights, processes tokens, performs inference, and generates responses.
+
+Typical responsibilities:
+- Loading and unloading models.
+- Managing GPU/CPU memory.
+- Tokenization and inference.
+- Quantization support.
+- Batching and inference optimization.
+- Exposing APIs (often OpenAI-compatible).
+
+#### [Frameworks](/ai/llm/frameworks) aka "Toolkit"
+A programming library or development environment that provides reusable abstractions for building LLM-powered applications.
+
+Typical responsibilities:
+- Model-provider abstractions.
+- Prompt templates.
+- Structured outputs.
+- Tool definitions.
+- Retrieval-augmented generation (RAG).
+- Agent construction.
+- Workflow orchestration.
+- Memory and state abstractions.
+
+#### [Harnesses](llm/harnesses/) aka "Runtime"
+The runtime environment that manages an LLM's interaction with its surroundings. It determines what context the model receives, what tools it can use, how results are handled, and how execution proceeds.
+
+Typical responsibilities:
+- Constructing prompts and context.
+- Managing conversation history.
+- Tool invocation and result handling.
+- Context-window management.
+- Execution loops.
+- Permissions, guardrails, and checkpoints.
+- Persistence and recovery.
+
+#### [Agents](llm/agents) aka "Worker"
+A system in which an LLM is given a goal and can determine a sequence of actions to achieve it, observing the results and adapting its behavior. Note: an agent is a behavioral pattern, not necessarily a separate piece of software. An agent generally runs inside a harness.
+
+Typical responsibilities:
+- Goal interpretation.
+- Planning and task decomposition.
+- Choosing tools and actions.
+- Observing results.
+- Adjusting plans.
+- Iterating until completion or failure.
+
+#### [Interface Front-Ends](llm/frontends) aka "Portal"
+A user-facing application that provides a convenient interface for interacting with one or more LLMs.
+
+Typical responsibilities:
+- Chat interfaces.
+- Model selection.
+- Conversation history.
+- File uploads.
+- User authentication.
+- RAG interfaces.
+- Model and provider configuration.
+- Sometimes tool and agent access.
+
+#### [Assistants](llm/assistants/)
+
+* [DeepTutor: AI-Powered Personalized Learning Assistant](https://github.com/HKUDS/DeepTutor): Your AI Learning Companion - Transform any document into an interactive learning experience
 
 #### [Benchmarks](/ai/llm/benchmarks)
 
 #### [Bots](/ai/llm/bots)
 
-#### [Engines](/ai/llm/engines)
-
-#### [Frameworks](/ai/llm/frameworks)
-
-#### [Front-Ends](/ai/llm/frontends)
-
 #### [Gateways](/ai/llm/gateways)
-
-#### [Harnesses](/ai/llm/harnesses)
 
 #### [Orchestration](/ai/llm/orchestration)
 
@@ -143,6 +180,7 @@ An advanced artificial intelligence (AI) system, built on deep learning and tran
 #### [Research](/ai/llm/research)
 
 #### [Servers](/ai/llm/servers)
+A server is an API wrapper around an in-process inference engine and models.
 
 #### [Skills](/ai/llm/skills)
 

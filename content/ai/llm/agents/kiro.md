@@ -1,5 +1,5 @@
 title=Kiro
-tags=ai, tool, llm, coding agent, specification driven development
+tags=ai, tool, llm, harness, agent, portal, specification driven development
 summary=Bringing structure to AI coding with spec-driven development.
 ~~~~~~
 

@@ -1,5 +1,5 @@
-title=Gemini (agent)
-tags=ai, tool, cloud, llm, agent
+title=Gemini (portal)
+tags=ai, cloud, llm, portal
 summary=Google's AI agent.
 ~~~~~~
 

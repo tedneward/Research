@@ -1,5 +1,5 @@
 title=AnythingLLM
-tags=ai, tool, llm, inference engine, coding agent, assistant
+tags=ai, tool, llm, harness, agent, portal
 summary=Everything great about AI in one desktop application. Chat with docs, use AI Agents, and more - full locally and offline.
 ~~~~~~
 

@@ -1,5 +1,5 @@
 title=LobeHub
-tags=ai, tool, engine, chat ui, agent, team
+tags=ai, tool, llm, harness, agent, portal, organization
 summary=The ultimate space for work and life: to find, build, and collaborate with agent teammates that grow with you. 
 ~~~~~~
 

@@ -1,5 +1,5 @@
 title=LocalAI
-tags=ai, tool, llm, inference engine, chat ui
+tags=ai, tool, llm, inference engine, harness
 summary=Open-source AI engine; run any model - LLMs, vision, voice, image, video - on any hardware with no GPU required.
 ~~~~~~
 

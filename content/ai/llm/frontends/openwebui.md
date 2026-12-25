@@ -1,5 +1,5 @@
 title=OpenWebUI
-tags=ai, tool, llm, chat ui, lightweight harness
+tags=ai, tool, llm, harness, agent, portal
 summary=An extensible, feature-rich, user-friendly, self-hosted AI platform designed to operate entirely offline, supporting various LLM runners like Ollama and OpenAI-compatible APIs, with built-in inference engine for RAG.
 ~~~~~~
 

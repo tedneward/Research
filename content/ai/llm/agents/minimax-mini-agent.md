@@ -1,5 +1,5 @@
-title=Mini Agent
-tags=ai, tool, llm, agent, harness
+title=MiniMax Mini Agent
+tags=ai, llm, agent, harness, portal
 summary=A minimal yet professional single agent demo project that showcases the core execution pipeline and production-grade features of agents.
 ~~~~~~
 
