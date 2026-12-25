@@ -73,6 +73,7 @@ Because SLMs can be run locally and are easier and cheaper to develop, companies
 * [Small Language Models: A Comprehensive Overview](https://huggingface.co/blog/jjokah/small-language-model)
 * [Building AI Agents with Local Small Language Models](https://machinelearningmastery.com/building-ai-agents-with-local-small-language-models/)
 * [Enabling small language models to solve complex reasoning tasks](https://news.mit.edu/2025/enabling-small-language-models-solve-complex-reasoning-tasks-1212)
+* [I run a small local model on my laptop's integrated graphics, so my dedicated GPU stays free for other work](https://www.xda-developers.com/i-run-a-small-local-model-on-my-laptops-integrated-graphics-my-dedicated-gpu-stays-free-for-other-work/)
 
 ### Model lists
 

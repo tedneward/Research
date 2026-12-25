@@ -258,6 +258,7 @@ OpenCode is a powerful, open-source AI coding assistant that brings intelligent 
 - [Cursor Review 2026: Honest Pros & Cons](https://www.nxcode.io/resources/news/cursor-review-2026) - In-depth review of Cursor IDE
 - [AI Token Calculator](https://www.nxcode.io/tools/ai-token-calculator) - Calculate token usage and costs for 150+ AI models
 - [Best AI App Builders 2026](https://www.nxcode.io/resources/news/best-ai-app-builders-2026) - Complete guide to no-code AI app builders
+- [I ditched Claude Code's desktop app for its open-source rival that does the same jobs for free](https://www.xda-developers.com/ditched-claude-code-desktop-app-for-open-source-rival-same-jobs-for-free/)
 
 ## CLI Interface
 
