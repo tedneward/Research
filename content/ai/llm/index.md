@@ -3,11 +3,98 @@ tags=ai
 summary=Collection of links, notes, and models.
 ~~~~~~
 
-## Terminology
+## Ontology/Terminology
 
-* "engine": generates test
-* "harness": wraps an engine in a control loop with tools and memory
-* "agent": the complete running system created when you combine them (Engine + Harness + Goal)
+### [Specifications](specs)
+The collection of standards and documents that help ensure that everything can plug-and-play well together. Much of the LLM-based world is specified by pretty rough descriptions--there is little-to-no official standards work, so these are all *de facto* standards.
+
+### [Models](models)
+The trained neural network collection of nodes and vectors that constitute the core of an LLM-based stack.
+
+### [Inference Engines](engines)
+The software that actually runs the model: loads model weights, processes tokens, performs inference, and generates responses.
+
+Typical responsibilities:
+
+- Loading and unloading models.
+- Managing GPU/CPU memory.
+- Tokenization and inference.
+- Quantization support.
+- Batching and inference optimization.
+- Exposing APIs (often OpenAI-compatible).
+
+### [Frameworks](frameworks) aka "Toolkit"
+A programming library or development environment that provides reusable abstractions for building LLM-powered applications.
+
+Typical responsibilities:
+
+- Model-provider abstractions.
+- Prompt templates.
+- Structured outputs.
+- Tool definitions.
+- Retrieval-augmented generation (RAG).
+- Agent construction.
+- Workflow orchestration.
+- Memory and state abstractions.
+
+### [Harnesses](harnesses) aka "Runtime"
+The runtime environment that manages an LLM's interaction with its surroundings. It determines what context the model receives, what tools it can use, how results are handled, and how execution proceeds.
+
+Typical responsibilities:
+
+- Constructing prompts and context.
+- Managing conversation history.
+- Tool invocation and result handling.
+- Context-window management.
+- Execution loops.
+- Permissions, guardrails, and checkpoints.
+- Persistence and recovery.
+
+### [Orchestration](orchestration)
+Coordinating distinct and separate steps into a single process. (?)
+
+### [Agents](agents) aka "Worker"
+A system in which an LLM is given a goal and can determine a sequence of actions to achieve it, observing the results and adapting its behavior. Note: an agent is a behavioral pattern, not necessarily a separate piece of software. An agent generally runs inside a harness.
+
+Typical responsibilities:
+
+- Goal interpretation.
+- Planning and task decomposition.
+- Choosing tools and actions.
+- Observing results.
+- Adjusting plans.
+- Iterating until completion or failure.
+
+### [Interface Front-Ends](frontends) aka "Portal"
+A user-facing application that provides a convenient interface for interacting with one or more LLMs.
+
+Typical responsibilities:
+
+- Chat interfaces.
+- Model selection.
+- Conversation history.
+- File uploads.
+- User authentication.
+- RAG interfaces.
+- Model and provider configuration.
+- Sometimes tool and agent access.
+
+##### Front-end [Plugins](plugins)
+
+##### Front-end [Skills](skills)
+
+### [Assistants](assistants/)
+An agent geared specifically towards acting semi-autonomously on a predefined category of action, such as "research" or "office assistant" (email, calendar, etc).
+
+* [DeepTutor: AI-Powered Personalized Learning Assistant](https://github.com/HKUDS/DeepTutor): Your AI Learning Companion - Transform any document into an interactive learning experience
+
+### [Benchmarks](benchmarks)
+
+### [Gateways](gateways)
+
+### [Research](research)
+
+### [Spec-Driven Development](spec-driven)
 
 ## Places
 
@@ -121,23 +208,6 @@ summary=Collection of links, notes, and models.
     Phi 4 Mini 3.8B | ~6.90 tok/s | ~2.5 GB
     OpenHermes 7B | ~4.1–4.3 tok/s | ~4.1 GB
     Ministral 3 8B | ~3.16 tok/s | ~6 GB
-
-### Implementation
-
-* [Anatomy of an LLM](https://www.royvanrijn.com/anatomy-of-an-llm/): A visual walk through the machinery inside a large language model: from raw text, to tokens, to vectors, to attention, to the next token.
-* [Hackaday: An LLM from "Scratch"](https://hackaday.com/2026/05/07/an-llm-from-scratch/)
-* [Train LLM from Scratch](https://fareedkhan-dev.github.io/train-llm-from-scratch/): A straightforward method for training your LLM, from downloading data to generating text. [Source](https://github.com/FareedKhan-dev/train-llm-from-scratch)
-* [Train an LLM from Scratch](https://github.com/angelos-p/llm-from-scratch): A hands-on workshop where you write every piece of a GPT training pipeline yourself, understanding what each component does and why.
-* [Simple-LLM](https://github.com/naklecha/simple-llm): ~950 line, minimal, extensible LLM inference engine built from scratch.
-* [BUILDING AN INTELLIGENT ARCHITECTURE AGENT: LEVERAGING LLMS FOR AUTOMATED DIAGRAM GENERATION AND DOCUMENTATION](https://stal.blogspot.com/2025/09/building-intelligent-architecture-agent.html?m=1)
-* ["How to Build a Large Language Model from Scratch Using Python"](https://www.freecodecamp.org/news/how-to-build-a-large-language-model-from-scratch-using-python/)
-* ["How to build knowledge graphs using LLMs"](https://www.geeky-gadgets.com/building-knowledge-graphs-using-llms/)
-* ["Language Models are Few-Shot Learners"](https://dl.acm.org/doi/pdf/10.5555/3495724.3495883): "We demonstrate that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even becoming competitive with prior state-ofthe-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous nonsparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks. We also identify some datasets where GPT3’s few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora."
-* [The Large Language Model Course](https://huggingface.co/blog/mlabonne/llm-course)
-* [Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU)
-* ["Researchers from Virginia Tech and Microsoft Introduce Algorithm of Thoughts: An AI Approach That Enhances Exploration of Ideas And Power of Reasoning In Large Language Models (LLMs)"](https://www.marktechpost.com/2023/08/31/researchers-from-virginia-tech-and-microsoft-introduce-algorithm-of-thoughts-an-ai-approach-that-enhances-exploration-of-ideas-and-power-of-reasoning-in-large-language-models-llms/)
-* [A Survey of Reinforcement Learning for Large Reasoning Models](https://huggingface.co/papers/2509.08827): "In this paper, we survey recent advances in Reinforcement Learning (RL) for reasoning with Large Language Models (LLMs). RL has achieved remarkable success in advancing the frontier of LLM capabilities, particularly in addressing complex logical tasks such as mathematics and coding. As a result, RL has emerged as a foundational methodology for transforming LLMs into LRMs. With the rapid progress of the field, further scaling of RL for LRMs now faces foundational challenges not only in computational resources but also in algorithm design, training data, and infrastructure. To this end, it is timely to revisit the development of this domain, reassess its trajectory, and explore strategies to enhance the scalability of RL toward Artificial SuperIntelligence (ASI). In particular, we examine research applying RL to LLMs and LRMs for reasoning abilities, especially since the release of DeepSeek-R1, including foundational components, core problems, training resources, and downstream applications, to identify future opportunities and directions for this rapidly evolving area. We hope this review will promote future research on RL for broader reasoning models. Github: https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs"
-* WebLLM: High-Performance In-Browser LLM Inference Engine [Website](https://webllm.mlc.ai/) | [Source](https://github.com/mlc-ai/web-llm)
 
 ### Design Patterns
 
