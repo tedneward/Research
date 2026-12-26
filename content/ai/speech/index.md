@@ -3,6 +3,4 @@ tags=ai, speech, text-to-speech, speech-to-text
 summary=Collection of links and notes on the above.
 ~~~~~~
 
-## Tools
-
-* [typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac): Local speech-to-text for macOS on-device AI, fully private, optional cloud
+(No content yet)
