@@ -1,5 +1,5 @@
 title=Agent Client Protocol (ACP)
-tags=ai, distribution, protocol, agent
+tags=ai, distribution, protocol, agent, specification
 summary=Standardizes communication between code editors/IDEs and coding agents and is suitable for both local and remote scenarios.
 ~~~~~~
 

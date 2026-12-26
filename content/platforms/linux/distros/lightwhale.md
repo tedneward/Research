@@ -1,9 +1,9 @@
 title=Lightwhale (Linux)
 tags=platform, linux
-summary=A Linux distro built around the idea that the OS isn't what you maintain but something you boot.
+summary=A purpose-built operating system designed to run Docker containers effortlessly--it live-boots from an ISO straight into a fully functional Docker Engine, eliminating the need for installation or configuration.
 ~~~~~~
 
-[Website](https://lightwhale.asklandd.dk/)
+[Website](https://lightwhale.asklandd.dk/) | [Source](https://code.asklandd.dk/Lightwhale/lightwhale/)
 
 It's quite simple: download the ISO, write it to a USB using Rufus, and boot it. The design eliminates an installer, package selection screen, timezone configuration, or any of the other processes involved in installing a traditional Linux distro. It feels kind of like a video game cartridge; you plug in the USB, and Lightwhale boots live into a working Docker Engine. Once you boot the system, both the kernel and root filesystem load into memory, and that's where your system starts. In fact, after booting, you no longer need the boot media.
 

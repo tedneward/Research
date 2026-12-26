@@ -1,5 +1,5 @@
 title=Agent Definition Language (ADL)
-tags=ai, language, dsl, agent
+tags=ai, language, dsl, agent, specification
 summary=A vendor-neutral, open standard for defining AI agents.
 ~~~~~~
 

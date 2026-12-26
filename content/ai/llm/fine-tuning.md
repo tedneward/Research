@@ -48,8 +48,8 @@ summary=Notes and links on the "follow-up" training one can apply to an LLM to c
 
 Fine-tuning LLMs doesn’t have to mean building everything from the ground up. Several open-source frameworks are designed to streamline the process. These tools provide out-of-the-box support for training open-weight models on custom datasets. They make it easier to apply modern optimization techniques without having to write complex training code yourself. Many of these frameworks are also built with efficiency in mind, helping users reduce memory usage and speed up training, even on limited hardware.
 
-- [Axolotl](/ai/llm/models/axolotl)
-- [LLaMA Factory](/ai/llm/models/llama-factory)
-- [Torchtune](/ai/llm/models/torchtune)
-- [Unsloth](/ai/llm/models/unsloth)
+- [Axolotl](models/axolotl)
+- [LLaMA Factory](models/llama-factory)
+- [Torchtune](models/torchtune)
+- [Unsloth](frontends/unsloth)
 

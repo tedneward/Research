@@ -1,5 +1,5 @@
 title=A2UI
-tags=ai, distribution, presentation, protocol
+tags=ai, distribution, presentation, protocol, specification
 summary=An open-source project, complete with a format optimized for representing updateable agent-generated UIs and an initial set of renderers, that allows agents to generate or populate rich user interfaces.
 ~~~~~~
 

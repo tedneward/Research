@@ -1,5 +1,5 @@
 title=Language Model Training (How-Tos)
-tags=ai, llm, slm, training, fine-tuning, inference engine
+tags=ai, llm, slm, training
 summary=Training and fine-tuning language models.
 ~~~~~~
 
