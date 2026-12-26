@@ -1,5 +1,5 @@
 title=Rattle
-tags=language, native
+tags=language, native, proof
 summary=A Rust-like, dependently-typed language with goals of correctness, fast compilation, and fast binaries.
 ~~~~~~
 
