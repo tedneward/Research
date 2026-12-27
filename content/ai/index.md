@@ -39,6 +39,11 @@ tags=ai, machine learning, fuzzy logic, logic, expert system, nlp
 
     - [Hitchhiker's Guide to AI, Software Architecture, and Everything Else](https://stal.blogspot.com/2026/04/patterns-for-building-llm-and-agentic.html)
 
+## Speculation/Thinking-ahead
+
+* [Cheap Code Means More Governance](https://fffej.substack.com/p/cheap-code-means-more-governance?ref=techmanagerweekly.com#footnote-1)
+* [Ashby's Law of Requisite Variety](https://en.wikipedia.org/wiki/Variety_(cybernetics)): "... a control system must have at least as much variety as the system it’s trying to control. If you increase the variety of outputs a system produces (which is precisely what AI-assisted development does), you must develop a governance layer of at least equivalent variety, or you lose control."
+
 ## History
 
 - [The Quest for Artificial Intelligence: A History of Ideas and Achievements](http://ai.stanford.edu/~nilsson/QAI/qai.pdf) - Nils J. Nilsson (PDF)
@@ -94,7 +99,7 @@ Java:
 
 ### [Natural Language](/ai/natural-language)
 
-### [Large Language Models (LLMs)](/ai/llm/)
+### [Large Language Models (LLMs)](/ai/llm/models)
 
 An advanced artificial intelligence (AI) system, built on deep learning and transformer architectures, that is pre-trained on massive amounts of text data to understand, process, and generate human-like language. LLMs learn to predict the next word in a sequence, enabling them to perform tasks like text generation, translation, summarization, and responding to complex queries, though they are not perfect oracles and can generate incorrect information or exhibit bias. 
 

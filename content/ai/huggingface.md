@@ -1,9 +1,11 @@
 title=HuggingFace
-tags=ai, place
+tags=ai, place, tool
 summary=The platform where the machine learning community collaborates on models, datasets, and applications.
 ~~~~~~
 
 [Website](https://huggingface.co/)
+
+[HF Spaces](https://huggingface.co/spaces) | [Open source libraries](https://huggingface.co/docs) | [Local Models](https://huggingface.co/settings/local-apps) | [Hardware](https://huggingface.co/hardware) | [Posts](https://huggingface.co/posts) | [Community Articles](https://huggingface.co/blog) | [HF CLI](https://huggingface.co/docs/hub/agents-cli) | [Daily Papers](https://huggingface.co/papers) | [Data Studio](https://huggingface.co/datasets/MiniMaxAI/OctoCodingBench) | [Learn](https://huggingface.co/learn) | [Inference Playground](https://huggingface.co/playground) | [Image Generation](https://huggingface.co/models?pipeline_tag=text-to-image&other=lora) | [Smolagents](https://huggingface.co/docs/smolagents) | [Models](https://huggingface.co/models) | [Train a model](https://huggingface.co/docs/trl)
 
 ## Resources
 
