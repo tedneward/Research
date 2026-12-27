@@ -1,5 +1,5 @@
 title=OpenShot Video Editor
-tags=ai, llm, video generation
+tags=ai, video generation
 summary=A free, open-source video editor.
 ~~~~~~
 

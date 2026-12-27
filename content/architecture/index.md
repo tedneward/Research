@@ -48,6 +48,8 @@ Tomas Petricek's writings on the subject:
 
 [The Nature of Software](https://buttondown.email/natureofsoftware)
 
+[How a Request Travels](https://designed-to-scale.vercel.app/): Step-by-step walkthrough of scaling an application.
+
 ## Reading
 
 * ["You're Slicing your Architecture Wrong!"](https://dev.to/somedood/youre-slicing-your-architecture-wrong-4ob9); ["Screaming Architecture: Not Driven By Entities"](https://codeopinion.com/screaming-architecture-not-driven-by-entities/)

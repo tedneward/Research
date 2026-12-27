@@ -159,6 +159,7 @@ So far I haven't found a tool that does all of this. In particular, while some o
 * [Can You Grok It - Another DIY tunnel blog post](https://0xda.de/blog/2024/04/can-you-grok-it/)
 * [The Best Open-Source Ngrok Alternatives - An Overview and Comparison of Solutions Like LocalTunnel, Ngrok, and Tunnel](https://medium.com/@instatunnel/the-best-open-source-ngrok-alternatives-an-overview-and-comparison-of-solutions-like-localtunnel-e74b77746a3a)
 * [I replaced Tailscale with Pangolin for remote access, and it was much easier than I expected](https://www.xda-developers.com/replaced-tailscale-pangolin-remote-access-much-easier-than-expected/)
+* [Tailscale gives me remote access, but Cloudflare Tunnel lets me share](https://www.makeuseof.com/tailscale-gives-me-remote-access-but-cloudflare-tunnel-lets-me-share/)
 
 ### Discussions
 

@@ -28,4 +28,6 @@ summary=Collection of interesting/useful prompts for LLMs.
 - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) - a collection of system prompts extracted from AI tools
 - [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - a collection of extracted System Prompts from popular chatbots like ChatGPT, Claude & Gemini
 - [Prompt from Codex](https://github.com/openai/codex/blob/main/codex-rs/core/prompt.md) - Prompt used to steer behavior of OpenAI's Codex
+- [5 prompts that fixed my local LLM before I ever downloaded a bigger model](https://www.xda-developers.com/fix-local-llm-with-system-prompts-before-upgrading/): Give it context: `My website is a single Node app behind an Nginx reverse proxy on an Ubuntu server. I need help configuring it from the terminal.` Lead with an answer: `Give me an answer to my question first, then explain it afterward.` Ask for clarifying questions: `For non-trivial tasks, ask up to three clarifying questions before answering. Answer simple questions directly.` Let it admit when it doesn't know: `If you aren't sure about an answer, say so. State your assumptions and say how certain you are of them.` Require admissions of ignorance: `If a task needs more reasoning power than you're capable of providing, say so instead of attempting it.`
+
 

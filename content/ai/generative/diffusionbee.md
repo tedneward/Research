@@ -1,5 +1,5 @@
 title=DiffusionBee
-tags=ai, tool, llm, generative, macos
+tags=ai, tool, generative, macos
 summary=Fastest and easiest toolbox to run AI apps locally with Stable Diffusion.
 ~~~~~~
 

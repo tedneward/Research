@@ -1,5 +1,5 @@
 title=Motion Foundry
-tags=ai, llm, video generation, animation generation
+tags=ai, video, video generation, animation generation
 summary=Local, agent-first motion production with Studio, CLI, HTTP API and MCP; deterministic SVG, Sharp and FFmpeg rendering.
 ~~~~~~
 

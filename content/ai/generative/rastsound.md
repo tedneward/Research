@@ -1,5 +1,5 @@
 title=RastSound
-tags=ai, llm, music, sound
+tags=ai, music, sound
 summary=Collection of music/sound generation tools, cloud and local.
 ~~~~~~
 

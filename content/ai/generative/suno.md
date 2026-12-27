@@ -1,5 +1,5 @@
 title=Suno
-tags=ai, generative
+tags=ai, generative, audio
 summary=Generate music from prompts.
 ~~~~~~
 
