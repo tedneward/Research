@@ -68,6 +68,19 @@ Standalone Lisp environment: [Lisp in a Box!](https://common-lisp.net/project/li
 * [Ren](https://github.com/ren-lang/compiler) - Cleaner, clearer JavaScript. Modern scripting language for the Web.
 * [Urn](https://urn-lang.com/) - Lisp implementation for Lua. ([Code](https://github.com/SquidDev/urn)) ([Lobsters](https://lobste.rs/s/qzubyo/urn_lisp_implementation_for_lua))
 
+### Lisp OS
+
+* [LLMs are driving Lisp OS experimentation](https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291)
+* [Movitz](https://movitz.common-lisp.dev/) [Source](https://github.com/dym/movitz)
+* [Yalo](https://github.com/whily/yalo)
+* [Interim OS](https://github.com/mntmn/interim)
+* [Mezzano](https://github.com/froggey/Mezzano/)
+* [ChrysaLisp](https://github.com/vygr/ChrysaLisp)
+* [Lone](https://github.com/lone-lang/lone)
+* [Modus-Lisp](https://modus-lisp.github.io/)
+* [Clara OS](https://claraos.org/) [Source](https://github.com/the-clara-os/clara-os)
+* [Schevana](https://github.com/paveluv/Schevana)
+
 ### Reading
 
 * [John McCarthy's Home Page](http://www-formal.stanford.edu/jmc/)

@@ -9,6 +9,10 @@ tags=architecture
 
 [Architectural Metapatterns](https://metapatterns.io/introduction/): *Nice collection, though I'm not sure about the term "metapatterns" here...*
 
+Architecture and AI/LLMs:
+
+* [Designing Deterministic Systems for an Increasingly Probabilistic Software World](https://beyondterminus.substack.com/p/ai-ready-software-architecture)
+
 Tomas Petricek's writings on the subject:
 
 * [Where programs live?](https://tomasp.net/blog/2023/vague-spaces/)

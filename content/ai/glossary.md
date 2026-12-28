@@ -160,6 +160,11 @@ Multimodal refers to the ability of AI systems to process and combine multiple t
 #### Parameter-Efficient Fine Tuning (PEFT)
 This is the general term for techniques that involve fine tuning a model in an efficient way that does not require as much time or compute resources as training the model itself. Not only does fine-tuning imply less training cycles applied to an existing model, but the efficiency implies that the number of parameters that are effected are a subset of the full model which are now in the hundreds of billions.
 
+#### [Persistent Agent](https://www.langchain.com/blog/building-persistent-agents)
+For the past few years, most of the work of building agents has gone into getting a model to do a sufficient job at a given task. Models and harnesses are now good enough that we can push agents to do more: to work on loftier goals rather than one-off tasks. We're calling this new category of agents _persistent agents_, which: **Work toward a goal** that outlasts any single run; **Are always-on**, waking up when something happens and picking up where they left off; **Get better over time** by learning from past runs; and **Are multiplayer and multi-surface**, working directly inside the systems we already use across people and teams.
+
+What makes an agent persistent: Goal-oriented; Always-on; Event-driven; Improving over time; Multiplayer and multi-surface.
+
 #### Policy
 A policy is the behavior an agent follows. Given any situation, a policy will define the probability of taking each possible action. In LLM systems, part of that policy is learned in the model weights, but the behavior also depends on the surrounding scaffolding and harness. The same model can behave very differently depending on its prompts, tools, memory, and execution loop.
 
@@ -237,7 +242,7 @@ The trainer is what makes the agent better: it runs many agent episodes, scores 
 ##### [Rollout](https://huggingface.co/blog/agent-glossary#rollout)
 A rollout is one full agent run from start to finish: what the agent saw, what it did, and what reward it got at each step. It's also called a _trajectory_ or a _trace_, depending on the context. This is the raw data RL algorithms learn from.
 
-### [Reward](https://huggingface.co/blog/agent-glossary#reward)
+#### [Reward](https://huggingface.co/blog/agent-glossary#reward)
 The score that tells the training algorithm whether the model is getting better. It can be _verifiable_ (tests pass/fail, answer matches), or _learned_ (human preferences, LLM-as-judge), _sparse_ (one score at the end of an episode), or _dense_ (a score at each step). This is what the trainer uses to actually update the inner model's weights. For a thorough breakdown of each type, see the [Reward Architecture](https://huggingface.co/spaces/AdithyaSK/rl-environments-guide#dimension-4-reward-architecture) section in [Adithya](https://huggingface.co/AdithyaSK)'s guide.
 
 **Rubrics** break the reward into explicit dimensions with weights, rather than a single number. [OpenEnv](https://github.com/openenv/OpenEnv) and [Verifiers](https://github.com/willccbb/verifiers) implement rubrics as objects you can combine (`WeightedSum`, `Sequential`, `Gate`).
