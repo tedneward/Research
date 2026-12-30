@@ -3,6 +3,8 @@ tags=ai, llm, rag
 summary=Concepts, notes, links, reading
 ~~~~~~
 
+Finds sources to ground an answer; retrieve evidence, then generate.
+
 ## Reading
 
 ### Articles

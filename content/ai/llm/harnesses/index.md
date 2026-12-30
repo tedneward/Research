@@ -3,6 +3,8 @@ tags=ai, agent, harness
 summary=A category of tool around LLMs.
 ~~~~~~
 
+Tools, context, and a control loop around the model. (The model is only one component: Rules, Tools, State, Loop, Model.)
+
 ### Google Search AI definition
 
 An AI agent is the model that reasons and decides ("what/why"), while the harness is the surrounding software infrastructure ("how/where") that enables it to act. The agent (LLM) runs in a loop, taking actions and observing results, whereas the harness provides the tools, memory, and persistence needed for that loop to function, essentially acting as the agent's operating system. 

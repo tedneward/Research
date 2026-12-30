@@ -5,13 +5,13 @@ summary=Collection of links, notes, and models.
 
 ## Ontology/Terminology
 
-### [Specifications](specs)
+### [Specifications](./specs/)
 The collection of standards and documents that help ensure that everything can plug-and-play well together. Much of the LLM-based world is specified by pretty rough descriptions--there is little-to-no official standards work, so these are all *de facto* standards.
 
-### [Models](models)
+### [Models](./models/)
 The trained neural network collection of nodes and vectors that constitute the core of an LLM-based stack.
 
-### [Inference Engines](engines)
+### [Inference Engines](./engines/)
 The software that actually runs the model: loads model weights, processes tokens, performs inference, and generates responses.
 
 Typical responsibilities:
@@ -23,7 +23,10 @@ Typical responsibilities:
 - Batching and inference optimization.
 - Exposing APIs (often OpenAI-compatible).
 
-### [Frameworks](frameworks) aka "Toolkit"
+### "State" vs "Memory"
+State tracks *this* task. Long-term memory carries across tasks.
+
+### [Frameworks](./frameworks) aka "Toolkit"
 A programming library or development environment that provides reusable abstractions for building LLM-powered applications.
 
 Typical responsibilities:
@@ -37,7 +40,7 @@ Typical responsibilities:
 - Workflow orchestration.
 - Memory and state abstractions.
 
-### [Harnesses](harnesses) aka "Runtime"
+### [Harnesses](./harnesses) aka "Runtime"
 The runtime environment that manages an LLM's interaction with its surroundings. It determines what context the model receives, what tools it can use, how results are handled, and how execution proceeds.
 
 Typical responsibilities:
@@ -50,10 +53,13 @@ Typical responsibilities:
 - Permissions, guardrails, and checkpoints.
 - Persistence and recovery.
 
-### [Orchestration](orchestration)
-Coordinating distinct and separate steps into a single process. (?)
+### [Skills](./skills/)
+Reusable instructions and resources loaded when needed.
 
-### [Agents](agents) aka "Worker"
+### Orchestration
+Coordinating distinct and separate steps into a single logical process. Coordinates agents and steps in a workflow; start with one agent, add more for a reason.
+
+### [Agents](./agents) aka "Worker"
 A system in which an LLM is given a goal and can determine a sequence of actions to achieve it, observing the results and adapting its behavior. Note: an agent is a behavioral pattern, not necessarily a separate piece of software. An agent generally runs inside a harness.
 
 Typical responsibilities:
@@ -65,7 +71,7 @@ Typical responsibilities:
 - Adjusting plans.
 - Iterating until completion or failure.
 
-### [Interface Front-Ends](frontends) aka "Portal"
+### [Interface Front-Ends](./frontends) aka "Portal"
 A user-facing application that provides a convenient interface for interacting with one or more LLMs.
 
 Typical responsibilities:
@@ -95,6 +101,9 @@ An agent geared specifically towards acting semi-autonomously on a predefined ca
 ### [Research](research)
 
 ### [Spec-Driven Development](spec-driven)
+
+### Evals
+Tests that determine whether an agent does the job well.
 
 ## Places
 

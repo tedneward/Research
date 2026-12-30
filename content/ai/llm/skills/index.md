@@ -1,6 +1,6 @@
-title=Agent Skills
+title=Skills (LLMs)
 tags=ai, agent, skills
-summary=Thoughts and notes on the topic.
+summary=Reusable instructions and resources loaded when needed.
 ~~~~~~
 
 [Website](https://agentskills.io/home) | [Source](https://github.com/agentskills/agentskills) | [Specification](https://agentskills.io/specification)
